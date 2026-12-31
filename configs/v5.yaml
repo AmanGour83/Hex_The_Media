@@ -1,0 +1,14 @@
+# Frozen Phase 1 baseline ("v5"): texture-masked, JPEG-aware PGD against the SD 1.5 VAE encoder.
+eps: 10            # per-pixel ceiling, in 0-255 units, reached only in textured areas
+alpha: 2           # starting step size, in 0-255 units (cosine-decayed)
+steps: 200
+resolution: 512
+seed: 42
+model_id: "stable-diffusion-v1-5/stable-diffusion-v1-5"
+mask_kernel: 9
+mask_floor: 0.15   # share of eps allowed in flat areas
+resize_range: [0.6, 1.0]
+blur_prob: 0.5
+jpeg_prob: 0.8
+jpeg_quality: [50, 90]
+noise_std: 0.01

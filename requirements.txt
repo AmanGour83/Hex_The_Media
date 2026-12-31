@@ -1,0 +1,14 @@
+# Install PyTorch (+ torchvision) FIRST, from https://pytorch.org (pick your CUDA version).
+# On Kaggle, torch and torchvision are already installed.
+#
+# Versions are deliberately unpinned. After your first successful end-to-end run,
+# run `pip freeze > requirements.lock.txt` and commit that file for reproducibility.
+numpy
+pillow
+pyyaml
+diffusers
+transformers
+accelerate
+lpips
+kornia>=0.8
+pytest

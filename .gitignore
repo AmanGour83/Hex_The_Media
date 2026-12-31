@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.pytest_cache/
+# data and outputs never go in git
+outputs/
+models/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.jpg
+*.jpeg
+*.png
+*.webp
+!docs/*.png
